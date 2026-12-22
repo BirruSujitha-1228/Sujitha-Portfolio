@@ -43,9 +43,25 @@ const projects = [
       "Practised object-oriented programming concepts and Java fundamentals.",
       "Implemented basic ATM-style operations and menu-driven interaction."
     ],
-    link: "",
-    linkLabel: "Project details"
+    link: "https://github.com/BirruSujitha-1228/ATM-Project",
+    linkLabel: "View on GitHub"
+  },
+    {
+    number: "03",
+    name: "FoodieHub",
+    type: "Java Web Application",
+    description: "An online food ordering application where customers can browse food items, manage their cart, and place orders.",
+    stack: ["Java", "Servlets", "JSP", "JDBC", "MySQL", "HTML", "CSS"],
+    points: [
+      "Implemented customer registration, login, food browsing, and cart management.",
+      "Developed order placement and order history features.",
+      "Created a separate admin module to manage food items and customer orders.",
+      "Implemented password hashing using BCrypt."
+    ],
+    link: "https://github.com/BirruSujitha-1228/FoodieHub",
+    linkLabel: "View on GitHub"
   }
+
 ];
 
 function App() {
@@ -111,7 +127,7 @@ function App() {
             <div className="stats-grid">
               <div className="stat-card"><span className="stat-number">8.84</span><span className="stat-caption">B.Tech CGPA</span></div>
               <div className="stat-card"><span className="stat-number">2026</span><span className="stat-caption">Graduate</span></div>
-              <div className="stat-card"><span className="stat-number">02</span><span className="stat-caption">Featured projects</span></div>
+              <div className="stat-card"><span className="stat-number">03</span><span className="stat-caption">Featured projects</span></div>
               <div className="stat-card"><span className="stat-number">Java</span><span className="stat-caption">Primary focus</span></div>
             </div>
           </div>
